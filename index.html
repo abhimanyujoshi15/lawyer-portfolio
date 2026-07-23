@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advocate Abhishek Singh Shekhawat | Independent Legal Practice</title>
+    
+    <!-- Google Fonts: Playfair Display (Serif) & Inter (Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#0f172a',       
+                        charcoal: '#1e293b',   
+                        gold: '#b49352',       
+                        lightBg: '#f8fafc',    
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-gray-700 bg-lightBg antialiased selection:bg-gold selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md shadow-sm z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <a href="#" class="font-serif text-xl font-bold text-navy tracking-wide">
+                    Adv. Abhishek <span class="text-gold">Shekhawat</span>
+                </a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-sm font-medium text-gray-600 hover:text-gold transition">About</a>
+                    <a href="#practice-areas" class="text-sm font-medium text-gray-600 hover:text-gold transition">Practice Areas</a>
+                    <a href="#contact" class="text-sm font-medium text-gray-600 hover:text-gold transition">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 lg:pt-48 lg:pb-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="order-2 lg:order-1">
+                    <p class="text-gold font-medium tracking-widest uppercase text-sm mb-4">Independent Legal Practitioner</p>
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-navy font-bold leading-tight mb-6">
+                        Advocate Abhishek <br> Singh Shekhawat
+                    </h1>
+                    <p class="text-xl text-gray-500 mb-8 max-w-lg leading-relaxed">
+                        Operating an independent legal office in Jaipur, bringing extensive litigation and advisory expertise backed by experience as an Associate at <span class="text-navy font-semibold">LHA & Partners</span>.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#practice-areas" class="inline-flex justify-center items-center px-8 py-3 bg-navy text-white text-sm font-medium rounded hover:bg-charcoal transition shadow-lg">
+                            Practice Areas
+                        </a>
+                        <a href="#contact" class="inline-flex justify-center items-center px-8 py-3 bg-white text-navy border border-gray-200 text-sm font-medium rounded hover:border-gold hover:text-gold transition">
+                            Visit My Office
+                        </a>
+                    </div>
+                </div>
+                <!-- CHANGED: Removed the gold background div and cleaned up the image styling -->
+                <div class="order-1 lg:order-2 flex justify-center items-center">
+                    <img src="profile.png" alt="Advocate Abhishek Singh Shekhawat" class="w-full h-auto max-h-[600px] object-contain drop-shadow-md rounded-sm">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-navy text-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <div>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold mb-6">About My Practice</h2>
+                    <div class="w-16 h-1 bg-gold mb-8"></div>
+                    <p class="text-gray-300 leading-relaxed mb-6">
+                        I operate an independent legal office in Jaipur, dedicated to delivering ethical, client-focused, and result-oriented legal services. My practice is built on a foundation of strategic litigation and personalized client advisory.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed">
+                        My independent practice is strengthened by the substantial experience I have gained serving as an Associate at <strong>LHA & Partners</strong>. Through this ongoing affiliation, I have contributed to complex litigation, rigorous legal research, and drafting across a wide spectrum of legal disciplines before various courts and authorities.
+                    </p>
+                </div>
+                <div class="bg-charcoal p-10 rounded-lg border border-gray-700 shadow-xl">
+                    <h3 class="font-serif text-2xl font-bold mb-4 text-gold">LHA & Partners Experience</h3>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        LHA & Partners traces its roots to Legal Help Associates, founded in 2017 in Jaipur. 
+                    </p>
+                    <p class="text-gray-300 leading-relaxed">
+                        The firm holds a strong reputation in matrimonial disputes, criminal litigation, RERA matters, DRT proceedings, registration of documents, revenue cases, land disputes, and trademark litigation. My work here significantly informs the high standards of professionalism and integrity I bring to my personal office.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Practice Areas Section -->
+    <section id="practice-areas" class="py-24 bg-lightBg">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <p class="text-gold font-medium tracking-widest uppercase text-sm mb-2">Expertise</p>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-navy mb-4">Practice Areas</h2>
+                <div class="w-16 h-1 bg-navy mx-auto"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 group">
+                    <div class="w-12 h-12 bg-lightBg rounded flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-white text-gold transition">
+                        <i class="fa-solid fa-gavel text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-navy mb-3">Criminal Cases</h3>
+                    <p class="text-sm text-gray-500">Robust defense and strategic litigation for a wide spectrum of criminal charges and proceedings.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 group">
+                    <div class="w-12 h-12 bg-lightBg rounded flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-white text-gold transition">
+                        <i class="fa-solid fa-trademark text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-navy mb-3">Trademark</h3>
+                    <p class="text-sm text-gray-500">Comprehensive intellectual property services including trademark registration, protection, and litigation.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 group">
+                    <div class="w-12 h-12 bg-lightBg rounded flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-white text-gold transition">
+                        <i class="fa-regular fa-building text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-navy mb-3">RERA</h3>
+                    <p class="text-sm text-gray-500">Expert counsel and representation in real estate matters under the Real Estate (Regulation and Development) Act.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 group">
+                    <div class="w-12 h-12 bg-lightBg rounded flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-white text-gold transition">
+                        <i class="fa-solid fa-scale-balanced text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-navy mb-3">DRT</h3>
+                    <p class="text-sm text-gray-500">Dedicated representation in Debt Recovery Tribunal proceedings for financial disputes and recoveries.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 group">
+                    <div class="w-12 h-12 bg-lightBg rounded flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-white text-gold transition">
+                        <i class="fa-solid fa-users-slash text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-navy mb-3">Matrimonial Disputes</h3>
+                    <p class="text-sm text-gray-500">Sensitive and pragmatic resolution of family and matrimonial conflicts through negotiation and litigation.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 group">
+                    <div class="w-12 h-12 bg-lightBg rounded flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-white text-gold transition">
+                        <i class="fa-solid fa-heart-crack text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-navy mb-3">Divorce Lawyer</h3>
+                    <p class="text-sm text-gray-500">Compassionate yet firm legal support guiding clients through the complexities of divorce proceedings.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 group">
+                    <div class="w-12 h-12 bg-lightBg rounded flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-white text-gold transition">
+                        <i class="fa-solid fa-file-signature text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-navy mb-3">Marriage Registration</h3>
+                    <p class="text-sm text-gray-500">Smooth, hassle-free legal assistance for the registration of marriages across different acts.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 group">
+                    <div class="w-12 h-12 bg-lightBg rounded flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-white text-gold transition">
+                        <i class="fa-solid fa-unlock-keyhole text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-navy mb-3">Bail Matters</h3>
+                    <p class="text-sm text-gray-500">Urgent and effective representation for securing regular, anticipatory, and interim bail.</p>
+                </div>
+
+                <div class="bg-white p-8 rounded shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 border border-gray-100 group">
+                    <div class="w-12 h-12 bg-lightBg rounded flex items-center justify-center mb-6 group-hover:bg-gold group-hover:text-white text-gold transition">
+                        <i class="fa-solid fa-file-contract text-xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-semibold text-navy mb-3">Document Registration</h3>
+                    <p class="text-sm text-gray-500">Legal drafting and registration of vital documents including Sale Deeds, Wills, and Trust Deeds.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section with Map -->
+    <footer id="contact" class="bg-charcoal text-white pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-start mb-12">
+                <!-- Contact Details -->
+                <div class="space-y-8">
+                    <div>
+                        <h2 class="font-serif text-3xl font-bold mb-4">Visit My Office</h2>
+                        <p class="text-gray-400 max-w-md">Reach out to schedule a consultation at my personal office. I am here to provide clear, strategic guidance tailored to your needs.</p>
+                    </div>
+                    
+                    <div class="space-y-6">
+                        <a href="tel:7014759951" class="flex items-center gap-4 text-gray-300 hover:text-gold transition group">
+                            <div class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center group-hover:bg-gold group-hover:text-white transition shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <span class="text-lg">+91 7014759951</span>
+                        </a>
+                        <a href="mailto:Advshekhawat18@gmail.com" class="flex items-center gap-4 text-gray-300 hover:text-gold transition group">
+                            <div class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center group-hover:bg-gold group-hover:text-white transition shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <span class="text-lg">Advshekhawat18@gmail.com</span>
+                        </a>
+                        <!-- Address -->
+                        <div class="flex items-start gap-4 text-gray-300 group">
+                            <div class="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center group-hover:bg-gold group-hover:text-white transition shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <span class="text-base leading-relaxed pt-1">
+                                Plot No 225, Office No 202,<br>
+                                Mansarovar Colony, New Kalwar Rd,<br>
+                                New Colony, Jhotwara,<br>
+                                Jaipur, Rajasthan 302012<br>
+                                <span class="text-sm text-gray-500 mt-1 block">Location Code: WQV3+XF</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Google Maps Embed -->
+                <div class="w-full h-[350px] lg:h-[420px] rounded-lg overflow-hidden shadow-2xl border border-gray-700 relative">
+                    <iframe 
+                        src="https://maps.google.com/maps?q=WQV3%2BXF%20Jaipur&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+            
+            <div class="pt-8 border-t border-gray-800 text-center text-sm text-gray-500">
+                <p>&copy; 2026 Advocate Abhishek Singh Shekhawat. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
